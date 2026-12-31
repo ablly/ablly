@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+<title id="title">Hello, I'm Ablly</title><desc id="desc">Light personal introduction banner for Ablly's GitHub profile.</desc>
+<rect width="1000" height="230" rx="8" fill="#F4F5F7"/>
+<path d="M32 28V202" stroke="#5669D8" stroke-width="2" opacity=".4"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#23252A">
+<text x="68" y="72" font-size="36" font-weight="600">Hello, I'm <tspan fill="#455AD1">Ablly.</tspan></text>
+<text x="68" y="130" font-size="28">AI products, full-stack systems, and research.</text>
+<text x="68" y="173" font-size="23" fill="#444955">A computer science student exploring how intelligence works.</text>
+</g>
+<g transform="translate(914 32)" fill="none" stroke="#353C4C" stroke-width="3.2" stroke-linecap="round"><path d="M8 3L0 11l8 8m18-16 8 8-8 8m-5-20-8 24"/></g><circle cx="955" cy="184" r="5" fill="#586BE0"/>
+</svg>
