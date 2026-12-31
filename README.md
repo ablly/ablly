@@ -51,11 +51,11 @@ I am interested in connecting **perception, prediction, and action** — from re
   <a href="https://github.com/ablly"><img alt="GitHub contribution activity" src="https://img.shields.io/badge/GITHUB-CONTRIBUTIONS-2EA043?style=for-the-badge&amp;logo=github"/></a>
 </p>
 
-| Project | Live repository stars | Main language |
+| Project | Live repository stars | Public repository language / release |
 | :--- | :--- | :--- |
-| [Morphix AI](https://morphix-ai.com) | ![Morphix stars](https://img.shields.io/github/stars/ablly/morphixai?style=flat-square&label=Stars&color=0D9BB5) | ![Morphix language](https://img.shields.io/github/languages/top/ablly/morphixai?style=flat-square&label=Language&color=3178C6) |
-| [VEO AI](https://github.com/ablly/veo-ai-platform) | ![VEO stars](https://img.shields.io/github/stars/ablly/veo-ai-platform?style=flat-square&label=Stars&color=8B5CF6) | ![VEO language](https://img.shields.io/github/languages/top/ablly/veo-ai-platform?style=flat-square&label=Language&color=3178C6) |
-| [BloomX](https://github.com/ablly/bloomx) | ![BloomX stars](https://img.shields.io/github/stars/ablly/bloomx?style=flat-square&label=Stars&color=219567) | ![BloomX language](https://img.shields.io/github/languages/top/ablly/bloomx?style=flat-square&label=Language&color=3178C6) |
+| [Morphix AI](https://morphix-ai.com) | ![Morphix stars](https://img.shields.io/github/stars/ablly/morphixai?style=flat-square&label=Stars&color=0D9BB5) | ![Morphix language](https://img.shields.io/github/languages/top/ablly/morphixai?style=flat-square&color=3178C6) |
+| [VEO AI](https://github.com/ablly/veo-ai-platform) | ![VEO stars](https://img.shields.io/github/stars/ablly/veo-ai-platform?style=flat-square&label=Stars&color=8B5CF6) | ![VEO language](https://img.shields.io/github/languages/top/ablly/veo-ai-platform?style=flat-square&color=3178C6) |
+| [BloomX](https://github.com/ablly/bloomx) | ![BloomX stars](https://img.shields.io/github/stars/ablly/bloomx?style=flat-square&label=Stars&color=219567) | ![BloomX language](https://img.shields.io/github/languages/top/ablly/bloomx?style=flat-square&color=3178C6) |
 | [ClaLite](https://github.com/ablly/ClaLite) | ![ClaLite stars](https://img.shields.io/github/stars/ablly/ClaLite?style=flat-square&label=Stars&color=D38123) | [Android demo](https://github.com/ablly/ClaLite/releases) |
 
 These metrics come from public repositories and update automatically. GitHub's native live contribution heatmap appears below this README.
