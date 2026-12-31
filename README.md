@@ -6,7 +6,6 @@
   <a href="https://morphix-ai.com"><img alt="Morphix AI" src="https://img.shields.io/badge/WEBSITE-MORPHIX_AI-0D9BB5?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
   <a href="https://www.morphix-ai.com/en/demo"><img alt="Live 3D demo" src="https://img.shields.io/badge/LIVE_DEMO-3D_VIEWER-5263CC?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/%E5%90%AF%E8%88%AA-%E5%91%A8-436a393b8"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge"/></a>
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/ablly?label=Followers&amp;style=for-the-badge&amp;logo=github&amp;color=243A50"/>
 </p>
 
 ### About me
@@ -47,20 +46,19 @@ I am interested in connecting **perception, prediction, and action** — from re
 ## 04 · GitHub activity
 
 <p align="center">
-  <a href="https://github.com/ablly">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=ablly&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub activity statistics for ablly" />
-  </a>
-  <a href="https://github.com/ablly?tab=repositories">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ablly&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Public repository language distribution" />
-  </a>
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/ablly?label=Followers&amp;style=for-the-badge&amp;logo=github&amp;color=243A50"/>
+  <a href="https://github.com/ablly?tab=repositories"><img alt="Explore public GitHub repositories" src="https://img.shields.io/badge/GITHUB-REPOSITORIES-5263CC?style=for-the-badge&amp;logo=github"/></a>
+  <a href="https://github.com/ablly"><img alt="GitHub contribution activity" src="https://img.shields.io/badge/GITHUB-CONTRIBUTIONS-2EA043?style=for-the-badge&amp;logo=github"/></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ablly?tab=repositories"><img alt="Public GitHub repositories" src="https://img.shields.io/badge/GITHUB-REPOSITORIES-243A50?style=for-the-badge&amp;logo=github"/></a>
-  <a href="https://github.com/ablly"><img alt="Official GitHub activity" src="https://img.shields.io/badge/GITHUB-CONTRIBUTIONS-2EA043?style=for-the-badge&amp;logo=github"/></a>
-</p>
+| Project | Live repository stars | Main language |
+| :--- | :--- | :--- |
+| [Morphix AI](https://morphix-ai.com) | ![Morphix stars](https://img.shields.io/github/stars/ablly/morphixai?style=flat-square&label=Stars&color=0D9BB5) | ![Morphix language](https://img.shields.io/github/languages/top/ablly/morphixai?style=flat-square&label=Language&color=3178C6) |
+| [VEO AI](https://github.com/ablly/veo-ai-platform) | ![VEO stars](https://img.shields.io/github/stars/ablly/veo-ai-platform?style=flat-square&label=Stars&color=8B5CF6) | ![VEO language](https://img.shields.io/github/languages/top/ablly/veo-ai-platform?style=flat-square&label=Language&color=3178C6) |
+| [BloomX](https://github.com/ablly/bloomx) | ![BloomX stars](https://img.shields.io/github/stars/ablly/bloomx?style=flat-square&label=Stars&color=219567) | ![BloomX language](https://img.shields.io/github/languages/top/ablly/bloomx?style=flat-square&label=Language&color=3178C6) |
+| [ClaLite](https://github.com/ablly/ClaLite) | ![ClaLite stars](https://img.shields.io/github/stars/ablly/ClaLite?style=flat-square&label=Stars&color=D38123) | [Android demo](https://github.com/ablly/ClaLite/releases) |
 
-The cards reflect publicly available data; GitHub's native contribution graph appears below this README.
+These metrics come from public repositories and update automatically. GitHub's native live contribution heatmap appears below this README.
 
 ## 05 · More work
 
